@@ -117,7 +117,7 @@
 ---
 
 <p align="center"><img src="https://github.com/ZoeMRuf/SmokingPot-Snake/blob/master/src/main/resources/SnakyBlack.png" alt="SnakyGreen" width="40px">
-  2024 Are Maksim
+  2026 Are Maksim
   <img src="https://github.com/ZoeMRuf/SmokingPot-Snake/blob/master/src/main/resources/SnakyBlack.png" alt="SnakyGreen" width="40px">
 
 </p>
